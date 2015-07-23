@@ -12,6 +12,8 @@ Adding articles can now be accessed by any nonprogrammer staff because of Wordpr
 
 As a conclusion, the entire OJT period was really fun. It sets as an eye opener of what would the real world be, what the industry is all about. I am honored and forever be thankful for Avanza, Inc. for all the lessons and for trusting us on this. This prepares us for what will be our future selves as a programmer. It excites me and I want to be part of a company that boosts and maximize my skill as a programmer.
 
+***
+
 References:
 
  Marcotte, Ethan (May 25, 2010). "Responsive Web design". A List Apart.
