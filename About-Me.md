@@ -7,3 +7,18 @@ Another company policy is arriving on time. Our shift starts at 9 am and ends at
 With regards to the relationship with the other  staff, I work harmoniously with them. They are very approachable and sociable person. The ambiance of the office is very much relaxing. It is not really stressful. It is a good coding environment.
 
 For our main task, the company has already had its own website before but it was not updated. The president of the company wants a new, fresh and updated version of the old website. The head of the IT team assigned me together with two other interns to work on this special project. So basically, I was task to be the website designer for the whole ojt period.
+
+***
+
+References:
+
+Marcotte, Ethan (May 25, 2010). "Responsive Web design". A List Apart.
+
+Otto, Mark (17 January 2012). "Bootstrap in A List Apart No. 342". Mark Otto.
+
+"Announcing Foundation by ZURB". Retrieved 20 July 2015.
+
+"WordPress Web Hosting". WordPress. Retrieved 20 July  2015.
+
+Avanza Logo.Retrieved from http://www.avanza.ph/imgs/avanzaLogo.JPG on 20 July 2015.
+***
