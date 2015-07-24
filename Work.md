@@ -7,3 +7,18 @@ Week3. So they checked on the website and loved it. But they wanted it to have a
 Week4. By Monday, we are 100% done, so we just uploaded the website using Filezilla. There are still errors on the server side so our supervisor told us that they will be fix it first before we can upload the website. The next day, the site has been already uploaded. We sent an email to IT department to check for some bugs and errors. So the whole week was spent debugging and finally  they approve the website.
 
 Week5(Monday and Tuesday) So they found some bugs on the mobile view so we fixed it. The next day, our last day, they congratulate us for a successful project and thank us for choosing Avanza. We celebrate and ate (and drink) outside together with some of the staff. This whole intern thing was really fun. It opened my eyes with what to expect in the real world. I’m really thankful that I chose this company. 
+
+***
+
+References:
+
+Marcotte, Ethan (May 25, 2010). "Responsive Web design". A List Apart.
+
+Otto, Mark (17 January 2012). "Bootstrap in A List Apart No. 342". Mark Otto.
+
+"Announcing Foundation by ZURB". Retrieved 20 July 2015.
+
+"WordPress Web Hosting". WordPress. Retrieved 20 July  2015.
+
+Avanza Logo.Retrieved from http://www.avanza.ph/imgs/avanzaLogo.JPG on 20 July 2015.
+***
