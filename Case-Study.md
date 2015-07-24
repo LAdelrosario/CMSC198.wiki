@@ -15,7 +15,6 @@ As a conclusion, the entire OJT period was really fun. It sets as an eye opener 
 ***
 
 References:
-***
 
 Marcotte, Ethan (May 25, 2010). "Responsive Web design". A List Apart.
 
@@ -26,4 +25,4 @@ Otto, Mark (17 January 2012). "Bootstrap in A List Apart No. 342". Mark Otto.
 "WordPress Web Hosting". WordPress. Retrieved 20 July  2015.
 
 Avanza Logo.Retrieved from http://www.avanza.ph/imgs/avanzaLogo.JPG on 20 July 2015.
-
+***
