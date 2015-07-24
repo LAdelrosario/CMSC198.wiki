@@ -15,6 +15,7 @@ As a conclusion, the entire OJT period was really fun. It sets as an eye opener 
 ***
 
 References:
+***
 
 Marcotte, Ethan (May 25, 2010). "Responsive Web design". A List Apart.
 
